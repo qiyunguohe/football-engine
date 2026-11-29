@@ -2,7 +2,7 @@
   "n_leagues": 33,
   "n_matches": 413,
   "external_added": 29,
-  "generated_at": "2026-11-28T20:55:52.304362",
+  "generated_at": "2026-11-29T18:54:07.745069",
   "leagues": [
     {
       "league": "挪超",
@@ -481,23 +481,6 @@
       "recent10_roi": 0.95
     },
     {
-      "league": "英社区盾",
-      "n": 1,
-      "hit_rate": 1.0,
-      "avg_odds": 2.37,
-      "roi": 1.37,
-      "avg_confidence": 0.1281,
-      "verdict": "样本不足",
-      "recent_n": 1,
-      "recent_hits": 1,
-      "recent_hit_rate": 1.0,
-      "recent_roi": 1.37,
-      "recent10_n": 1,
-      "recent10_hits": 1,
-      "recent10_hit_rate": 1.0,
-      "recent10_roi": 1.37
-    },
-    {
       "league": "欧超杯",
       "n": 1,
       "hit_rate": 1.0,
@@ -538,6 +521,23 @@
       "avg_odds": 2.44,
       "roi": -1.0,
       "avg_confidence": 0.1945,
+      "verdict": "样本不足",
+      "recent_n": 1,
+      "recent_hits": 0,
+      "recent_hit_rate": 0.0,
+      "recent_roi": -1.0,
+      "recent10_n": 1,
+      "recent10_hits": 0,
+      "recent10_hit_rate": 0.0,
+      "recent10_roi": -1.0
+    },
+    {
+      "league": "英社区盾",
+      "n": 1,
+      "hit_rate": 0.0,
+      "avg_odds": 2.37,
+      "roi": -1.0,
+      "avg_confidence": 0.1281,
       "verdict": "样本不足",
       "recent_n": 1,
       "recent_hits": 0,

@@ -54,7 +54,7 @@
     "half_away_score": 2
   },
   {
-    "match_id": "3762795",
+    "match_id": "周六005",
     "home_score": 0,
     "away_score": 1,
     "home_team": "贝蒂斯",
@@ -99,7 +99,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3763701",
+    "match_id": "周六010",
     "home_score": 2,
     "away_score": 1,
     "home_team": "美因茨",
@@ -117,7 +117,7 @@
     "half_away_score": 2
   },
   {
-    "match_id": "3755045",
+    "match_id": "周六012",
     "home_score": 3,
     "away_score": 0,
     "home_team": "利兹联",
@@ -144,7 +144,7 @@
     "half_away_score": 1
   },
   {
-    "match_id": "3745059",
+    "match_id": "周六015",
     "home_score": 1,
     "away_score": 2,
     "home_team": "都灵",
@@ -153,7 +153,7 @@
     "half_away_score": 2
   },
   {
-    "match_id": "3635033",
+    "match_id": "周六016",
     "home_score": 2,
     "away_score": 1,
     "home_team": "罗森博格",
@@ -171,7 +171,7 @@
     "half_away_score": 2
   },
   {
-    "match_id": "3763693",
+    "match_id": "周六018",
     "home_score": 2,
     "away_score": 2,
     "home_team": "斯图加特",
@@ -180,12 +180,171 @@
     "half_away_score": 1
   },
   {
-    "match_id": "3762801",
+    "match_id": "周六019",
     "home_score": 2,
     "away_score": 3,
     "home_team": "埃尔切",
     "away_team": "马竞",
     "half_home_score": 1,
     "half_away_score": 3
+  },
+  {
+    "match_id": "周六006",
+    "home_team": "弗洛西诺",
+    "away_team": "帕尔马",
+    "home_score": 3,
+    "away_score": 0,
+    "competition": "意甲",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六007",
+    "home_team": "帕德博恩",
+    "away_team": "沙尔克04",
+    "home_score": 8,
+    "away_score": 1,
+    "competition": "德甲",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六008",
+    "home_team": "科隆",
+    "away_team": "埃沃斯堡",
+    "home_score": 5,
+    "away_score": 0,
+    "competition": "德甲",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六009",
+    "home_team": "汉堡",
+    "away_team": "拜仁",
+    "home_score": 0,
+    "away_score": 0,
+    "competition": "德甲",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六011",
+    "home_team": "曼联",
+    "away_team": "布伦特",
+    "home_score": 0,
+    "away_score": 4,
+    "competition": "英超",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六013",
+    "home_team": "女王巡游",
+    "away_team": "谢菲联",
+    "home_score": 1,
+    "away_score": 1,
+    "competition": "英冠",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六014",
+    "home_team": "摩雷伦斯",
+    "away_team": "圣克拉拉",
+    "home_score": 0,
+    "away_score": 2,
+    "competition": "葡超",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六017",
+    "home_team": "伊普斯",
+    "away_team": "维拉",
+    "home_score": 2,
+    "away_score": 2,
+    "competition": "英超",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六020",
+    "home_team": "国际米兰",
+    "away_team": "热那亚",
+    "home_score": 4,
+    "away_score": 0,
+    "competition": "意甲",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六021",
+    "home_team": "勒芒",
+    "away_team": "里尔",
+    "home_score": 2,
+    "away_score": 1,
+    "competition": "法甲",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六022",
+    "home_team": "坎布尔",
+    "away_team": "鹿斯巴达",
+    "home_score": 2,
+    "away_score": 2,
+    "competition": "荷甲",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周六023",
+    "home_team": "帕梅拉斯",
+    "away_team": "拉普大学",
+    "home_score": 1,
+    "away_score": 0,
+    "competition": "解放者杯",
+    "match_date": "2026-11-28",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "3744989",
+    "home_score": 4,
+    "away_score": 0,
+    "home_team": "国米",
+    "away_team": "热那亚",
+    "half_home_score": 3,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3748491",
+    "home_score": 2,
+    "away_score": 2,
+    "home_team": "坎布尔",
+    "away_team": "鹿特丹斯巴达",
+    "half_home_score": 1,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3883563",
+    "home_score": 1,
+    "away_score": 0,
+    "home_team": "帕尔梅拉斯",
+    "away_team": "拉普拉塔大学生",
+    "half_home_score": 0,
+    "half_away_score": 0
   }
 ]
