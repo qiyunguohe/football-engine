@@ -1,0 +1,115 @@
+[
+  {
+    "match_id": "周二001",
+    "home_team": "浦项制铁",
+    "away_team": "上海海港",
+    "home_score": 2,
+    "away_score": 1,
+    "competition": "亚精英赛",
+    "match_date": "2026-12-01",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周二002",
+    "home_team": "柔佛",
+    "away_team": "大田市民",
+    "home_score": 3,
+    "away_score": 1,
+    "competition": "亚精英赛",
+    "match_date": "2026-12-01",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周二003",
+    "home_team": "北京国安",
+    "away_team": "叻武里",
+    "home_score": 0,
+    "away_score": 1,
+    "competition": "亚精英赛",
+    "match_date": "2026-12-01",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周二004",
+    "home_team": "基尔",
+    "away_team": "科隆",
+    "home_score": 5,
+    "away_score": 2,
+    "competition": "德国杯",
+    "match_date": "2026-12-01",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周二005",
+    "home_team": "威廉二世",
+    "away_team": "SBV精英",
+    "home_score": 1,
+    "away_score": 1,
+    "competition": "荷兰杯",
+    "match_date": "2026-12-01",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周二006",
+    "home_team": "考文垂",
+    "away_team": "伊普斯",
+    "home_score": 2,
+    "away_score": 0,
+    "competition": "英超",
+    "match_date": "2026-12-01",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周二007",
+    "home_team": "国际米兰",
+    "away_team": "热那亚",
+    "home_score": 1,
+    "away_score": 0,
+    "competition": "意杯",
+    "match_date": "2026-12-01",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "3828608",
+    "home_score": 0,
+    "away_score": 1,
+    "home_team": "北京国安",
+    "away_team": "拉查武里",
+    "half_home_score": 0,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3895879",
+    "home_score": 5,
+    "away_score": 2,
+    "home_team": "荷尔斯泰因",
+    "away_team": "科隆",
+    "half_home_score": 2,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3755062",
+    "home_score": 2,
+    "away_score": 0,
+    "home_team": "考文垂",
+    "away_team": "伊普斯维奇",
+    "half_home_score": 1,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3861324",
+    "home_score": 1,
+    "away_score": 0,
+    "home_team": "国米",
+    "away_team": "热那亚",
+    "half_home_score": 1,
+    "half_away_score": 0
+  }
+]
