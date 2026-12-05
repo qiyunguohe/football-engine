@@ -27,7 +27,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3635042",
+    "match_id": "周五003",
     "home_score": 3,
     "away_score": 5,
     "home_team": "莫尔德",
@@ -36,7 +36,7 @@
     "half_away_score": 2
   },
   {
-    "match_id": "3748507",
+    "match_id": "周五004",
     "home_score": 1,
     "away_score": 1,
     "home_team": "特尔斯达",
@@ -63,7 +63,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3744990",
+    "match_id": "周五007",
     "home_score": 1,
     "away_score": 0,
     "home_team": "博洛尼亚",
@@ -81,7 +81,7 @@
     "half_away_score": 2
   },
   {
-    "match_id": "3760434",
+    "match_id": "周五009",
     "home_score": 1,
     "away_score": 1,
     "home_team": "谢菲联",
@@ -90,12 +90,56 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3762822",
+    "match_id": "周五010",
     "home_score": 2,
     "away_score": 2,
     "home_team": "阿拉维斯",
     "away_team": "西班牙人",
     "half_home_score": 1,
     "half_away_score": 1
+  },
+  {
+    "match_id": "周五002",
+    "home_team": "比勒费",
+    "away_team": "德累斯顿",
+    "home_score": 0,
+    "away_score": 0,
+    "competition": "德乙",
+    "match_date": "2026-12-04",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周五005",
+    "home_team": "奥斯",
+    "away_team": "阿尔梅勒",
+    "home_score": 2,
+    "away_score": 0,
+    "competition": "荷乙",
+    "match_date": "2026-12-04",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周五006",
+    "home_team": "拜仁",
+    "away_team": "帕德博恩",
+    "home_score": 1,
+    "away_score": 0,
+    "competition": "德甲",
+    "match_date": "2026-12-04",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周五008",
+    "home_team": "图卢兹",
+    "away_team": "巴黎圣曼",
+    "home_score": 0,
+    "away_score": 2,
+    "competition": "法甲",
+    "match_date": "2026-12-04",
+    "match_no": "",
+    "status": "完赛"
   }
 ]
