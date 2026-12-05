@@ -124,5 +124,113 @@
     "away_team": "霍芬海姆",
     "half_home_score": 1,
     "half_away_score": 1
+  },
+  {
+    "match_id": "3755116",
+    "home_score": 2,
+    "away_score": 1,
+    "home_team": "利兹联",
+    "away_team": "伊普斯维奇",
+    "half_home_score": 1,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3755119",
+    "home_score": 3,
+    "away_score": 1,
+    "home_team": "曼联",
+    "away_team": "考文垂",
+    "half_home_score": 3,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3755106",
+    "home_score": 0,
+    "away_score": 2,
+    "home_team": "伯恩茅斯",
+    "away_team": "赫尔城",
+    "half_home_score": 0,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3755105",
+    "home_score": 3,
+    "away_score": 3,
+    "home_team": "阿斯顿维拉",
+    "away_team": "水晶宫",
+    "half_home_score": 0,
+    "half_away_score": 3
+  },
+  {
+    "match_id": "3635057",
+    "home_score": 1,
+    "away_score": 4,
+    "home_team": "奥勒松",
+    "away_team": "博德闪耀",
+    "half_home_score": 1,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3745024",
+    "home_score": 4,
+    "away_score": 4,
+    "home_team": "弗罗西诺内",
+    "away_team": "国米",
+    "half_home_score": 4,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3763731",
+    "home_score": 2,
+    "away_score": 1,
+    "home_team": "法兰克福",
+    "away_team": "不莱梅",
+    "half_home_score": 1,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3775689",
+    "home_score": 2,
+    "away_score": 2,
+    "home_team": "圣克拉拉",
+    "away_team": "波尔图",
+    "half_home_score": 0,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3748501",
+    "home_score": 1,
+    "away_score": 2,
+    "home_team": "阿尔克马尔",
+    "away_team": "埃因霍温",
+    "half_home_score": 0,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3747075",
+    "home_score": 0,
+    "away_score": 2,
+    "home_team": "斯特拉斯堡",
+    "away_team": "洛里昂",
+    "half_home_score": 0,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3747073",
+    "home_score": 0,
+    "away_score": 0,
+    "home_team": "巴黎FC",
+    "away_team": "勒芒",
+    "half_home_score": 0,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3755108",
+    "home_score": 1,
+    "away_score": 1,
+    "home_team": "布伦特福德",
+    "away_team": "曼城",
+    "half_home_score": 0,
+    "half_away_score": 1
   }
 ]
