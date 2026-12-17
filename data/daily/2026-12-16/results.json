@@ -36,7 +36,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3894002",
+    "match_id": "周三004",
     "home_score": 1,
     "away_score": 0,
     "home_team": "水晶宫",
@@ -45,7 +45,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3894003",
+    "match_id": "周三005",
     "home_score": 4,
     "away_score": 2,
     "home_team": "利物浦",
@@ -54,7 +54,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3861325",
+    "match_id": "周三006",
     "home_score": 1,
     "away_score": 1,
     "home_team": "那不勒斯",
@@ -68,6 +68,24 @@
     "away_score": 0,
     "home_team": "埃因霍温",
     "away_team": "维特斯",
+    "half_home_score": 0,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "周三003",
+    "home_score": 2,
+    "away_score": 0,
+    "home_team": "巴黎圣曼",
+    "away_team": "马姆洛迪",
+    "half_home_score": 1,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "周三007",
+    "home_score": 3,
+    "away_score": 0,
+    "home_team": "埃因霍温",
+    "away_team": "维迪斯",
     "half_home_score": 0,
     "half_away_score": 0
   }

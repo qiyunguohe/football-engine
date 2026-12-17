@@ -1000,10 +1000,10 @@
     "rest_days": 3
   },
   "维迪斯": {
-    "elo": 1236.0,
-    "attack": 0.6843,
-    "defense": 1.4018,
-    "form": -0.6704,
+    "elo": 1233.9,
+    "attack": 0.6176,
+    "defense": 1.3707,
+    "form": -0.7693,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -3296,10 +3296,10 @@
     "rest_days": 3
   },
   "埃因霍温": {
-    "elo": 1808.5,
-    "attack": 1.0226,
-    "defense": 0.3914,
-    "form": 0.6716,
+    "elo": 1810.6,
+    "attack": 1.0285,
+    "defense": 0.3532,
+    "form": 0.7701,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -5312,10 +5312,10 @@
     "rest_days": 3
   },
   "马姆洛迪": {
-    "elo": 1453.9,
-    "attack": 0.8892,
-    "defense": 1.0916,
-    "form": -0.2018,
+    "elo": 1448.0,
+    "attack": 0.8025,
+    "defense": 1.0555,
+    "form": -0.4413,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -6512,10 +6512,10 @@
     "rest_days": 3
   },
   "巴黎圣曼": {
-    "elo": 1766.8,
-    "attack": 1.1016,
-    "defense": 0.6641,
-    "form": 0.5906,
+    "elo": 1772.7,
+    "attack": 1.0646,
+    "defense": 0.5994,
+    "form": 0.7134,
     "injury": 0.0,
     "rest_days": 3
   },
