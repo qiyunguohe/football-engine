@@ -11864,10 +11864,10 @@
     "rest_days": 3
   },
   "悉尼FC": {
-    "elo": 1575.9,
-    "attack": 0.7383,
-    "defense": 0.5535,
-    "form": 0.1997,
+    "elo": 1596.6,
+    "attack": 0.7352,
+    "defense": 0.5178,
+    "form": 0.6079,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -11888,10 +11888,10 @@
     "rest_days": 3
   },
   "珀斯": {
-    "elo": 1514.5,
-    "attack": 0.8261,
-    "defense": 0.764,
-    "form": -0.1179,
+    "elo": 1504.1,
+    "attack": 0.7807,
+    "defense": 0.7599,
+    "form": -0.3825,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -11920,10 +11920,10 @@
     "rest_days": 3
   },
   "珀斯光荣": {
-    "elo": 1520.2,
-    "attack": 0.782,
-    "defense": 0.6634,
-    "form": -0.2737,
+    "elo": 1510.0,
+    "attack": 0.7409,
+    "defense": 0.6691,
+    "form": -0.4916,
     "injury": 0.0,
     "rest_days": 3
   },

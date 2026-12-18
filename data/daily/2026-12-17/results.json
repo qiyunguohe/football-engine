@@ -216,7 +216,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "2026-12-17_19873968",
+    "match_id": "周四007",
     "home_score": 2,
     "away_score": 0,
     "home_team": "根特",
@@ -252,7 +252,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "2026-12-17_19873979",
+    "match_id": "3841297",
     "home_score": 2,
     "away_score": 1,
     "home_team": "贝尔格莱德红星",
@@ -279,7 +279,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "2026-12-17_19873985",
+    "match_id": "周四005",
     "home_score": 5,
     "away_score": 1,
     "home_team": "北西兰",
@@ -288,7 +288,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "2026-12-17_19873987",
+    "match_id": "周四003",
     "home_score": 0,
     "away_score": 0,
     "home_team": "中日德兰",
@@ -324,7 +324,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "2026-12-17_19873996",
+    "match_id": "3841154",
     "home_score": 1,
     "away_score": 2,
     "home_team": "阿贾克斯",
@@ -342,7 +342,7 @@
     "half_away_score": 0
   },
   {
-    "match_id": "3841225",
+    "match_id": "周四004",
     "home_score": 4,
     "away_score": 0,
     "home_team": "亚特兰大",
@@ -358,5 +358,49 @@
     "away_team": "林肯红魔",
     "half_home_score": 5,
     "half_away_score": 0
+  },
+  {
+    "match_id": "周四001",
+    "home_team": "贝红星",
+    "away_team": "特拉布宗",
+    "home_score": 2,
+    "away_score": 1,
+    "competition": "欧协联",
+    "match_date": "2026-12-17",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周四002",
+    "home_team": "特温特",
+    "away_team": "阿拉木图",
+    "home_score": 1,
+    "away_score": 0,
+    "competition": "欧协联",
+    "match_date": "2026-12-17",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周四006",
+    "home_team": "摩纳哥",
+    "away_team": "红色小鬼",
+    "home_score": 6,
+    "away_score": 0,
+    "competition": "欧协联",
+    "match_date": "2026-12-17",
+    "match_no": "",
+    "status": "完赛"
+  },
+  {
+    "match_id": "周四008",
+    "home_team": "阿贾克斯",
+    "away_team": "赫塔费",
+    "home_score": 1,
+    "away_score": 2,
+    "competition": "欧协联",
+    "match_date": "2026-12-17",
+    "match_no": "",
+    "status": "完赛"
   }
 ]
