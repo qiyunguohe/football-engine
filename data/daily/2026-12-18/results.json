@@ -16,5 +16,41 @@
     "away_team": "珀斯光荣",
     "half_home_score": 0,
     "half_away_score": 0
+  },
+  {
+    "match_id": "3912180",
+    "home_score": 3,
+    "away_score": 1,
+    "home_team": "尼斯",
+    "away_team": "图卢兹",
+    "half_home_score": 1,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3763973",
+    "home_score": 2,
+    "away_score": 2,
+    "home_team": "纽伦堡",
+    "away_team": "奥斯纳布吕克",
+    "half_home_score": 1,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "3745019",
+    "home_score": 2,
+    "away_score": 6,
+    "home_team": "弗罗西诺内",
+    "away_team": "拉齐奥",
+    "half_home_score": 0,
+    "half_away_score": 2
+  },
+  {
+    "match_id": "3748235",
+    "home_score": 0,
+    "away_score": 3,
+    "home_team": "格拉夫夏普",
+    "away_team": "赫拉克勒斯",
+    "half_home_score": 0,
+    "half_away_score": 1
   }
 ]

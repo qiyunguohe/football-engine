@@ -704,10 +704,10 @@
     "rest_days": 3
   },
   "尼斯": {
-    "elo": 1645.1,
-    "attack": 0.7514,
-    "defense": 0.6317,
-    "form": 0.0211,
+    "elo": 1664.6,
+    "attack": 0.7837,
+    "defense": 0.6053,
+    "form": 0.3148,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1248,10 +1248,10 @@
     "rest_days": 3
   },
   "赫拉克勒斯": {
-    "elo": 1310.7,
-    "attack": 0.7388,
-    "defense": 1.2156,
-    "form": 0.2343,
+    "elo": 1379.9,
+    "attack": 0.7723,
+    "defense": 1.0971,
+    "form": 0.464,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1424,10 +1424,10 @@
     "rest_days": 3
   },
   "图卢兹": {
-    "elo": 1593.3,
-    "attack": 0.6376,
-    "defense": 0.7062,
-    "form": 0.0488,
+    "elo": 1573.8,
+    "attack": 0.6106,
+    "defense": 0.7429,
+    "form": -0.2658,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2384,10 +2384,10 @@
     "rest_days": 3
   },
   "拉齐奥": {
-    "elo": 1836.6,
-    "attack": 0.8171,
-    "defense": 0.4756,
-    "form": 0.665,
+    "elo": 1870.8,
+    "attack": 0.9485,
+    "defense": 0.4996,
+    "form": 0.7655,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -4744,10 +4744,10 @@
     "rest_days": 3
   },
   "纽伦堡": {
-    "elo": 1488.7,
-    "attack": 0.7089,
-    "defense": 0.9252,
-    "form": -0.1466,
+    "elo": 1487.0,
+    "attack": 0.7102,
+    "defense": 0.9054,
+    "form": -0.1026,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -10360,10 +10360,10 @@
     "rest_days": 3
   },
   "弗罗西诺内": {
-    "elo": 1636.0,
-    "attack": 0.9077,
-    "defense": 0.7531,
-    "form": 0.3762,
+    "elo": 1601.8,
+    "attack": 0.8896,
+    "defense": 0.8908,
+    "form": -0.0367,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -10392,10 +10392,10 @@
     "rest_days": 3
   },
   "奥斯纳布吕克": {
-    "elo": 1515.6,
-    "attack": 0.8815,
-    "defense": 0.9552,
-    "form": -0.09,
+    "elo": 1517.3,
+    "attack": 0.8659,
+    "defense": 0.9324,
+    "form": -0.063,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -11448,10 +11448,10 @@
     "rest_days": 3
   },
   "格拉夫夏普": {
-    "elo": 1523.7,
-    "attack": 0.9166,
-    "defense": 0.8497,
-    "form": 0.51,
+    "elo": 1454.5,
+    "attack": 0.8272,
+    "defense": 0.8724,
+    "form": 0.057,
     "injury": 0.0,
     "rest_days": 3
   },
