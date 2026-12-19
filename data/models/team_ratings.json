@@ -976,10 +976,10 @@
     "rest_days": 3
   },
   "谢菲联": {
-    "elo": 1362.9,
-    "attack": 0.5056,
-    "defense": 1.1246,
-    "form": 0.0367,
+    "elo": 1342.8,
+    "attack": 0.4563,
+    "defense": 1.0853,
+    "form": -0.2743,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1512,10 +1512,10 @@
     "rest_days": 3
   },
   "拜仁慕尼黑": {
-    "elo": 1935.5,
-    "attack": 0.9104,
-    "defense": 0.7253,
-    "form": -0.5484,
+    "elo": 1940.6,
+    "attack": 0.892,
+    "defense": 0.6546,
+    "form": -0.0839,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1552,10 +1552,10 @@
     "rest_days": 3
   },
   "西布罗姆": {
-    "elo": 1406.8,
-    "attack": 0.5097,
-    "defense": 0.9839,
-    "form": -0.6961,
+    "elo": 1426.9,
+    "attack": 0.5304,
+    "defense": 0.888,
+    "form": -0.1873,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -10536,10 +10536,10 @@
     "rest_days": 3
   },
   "不莱梅": {
-    "elo": 1596.3,
-    "attack": 0.8188,
-    "defense": 0.7146,
-    "form": -0.1851,
+    "elo": 1591.2,
+    "attack": 0.739,
+    "defense": 0.7153,
+    "form": -0.4296,
     "injury": 0.0,
     "rest_days": 3
   },
