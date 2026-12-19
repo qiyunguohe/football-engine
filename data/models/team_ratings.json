@@ -608,10 +608,10 @@
     "rest_days": 3
   },
   "罗马": {
-    "elo": 1837.8,
-    "attack": 0.8624,
-    "defense": 0.4232,
-    "form": -0.2339,
+    "elo": 1770.3,
+    "attack": 0.7783,
+    "defense": 0.4875,
+    "form": -0.4637,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -10368,10 +10368,10 @@
     "rest_days": 3
   },
   "尤文": {
-    "elo": 1649.9,
-    "attack": 0.7293,
-    "defense": 0.5027,
-    "form": 0.0824,
+    "elo": 1717.4,
+    "attack": 0.7637,
+    "defense": 0.4537,
+    "form": 0.3577,
     "injury": 0.0,
     "rest_days": 3
   },
