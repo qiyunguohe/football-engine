@@ -3264,10 +3264,10 @@
     "rest_days": 3
   },
   "门兴": {
-    "elo": 1490.4,
-    "attack": 0.6854,
-    "defense": 0.9751,
-    "form": -0.4495,
+    "elo": 1475.4,
+    "attack": 0.6538,
+    "defense": 0.9504,
+    "form": -0.6146,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -10544,10 +10544,10 @@
     "rest_days": 3
   },
   "沙尔克": {
-    "elo": 1446.7,
-    "attack": 0.4744,
-    "defense": 0.7401,
-    "form": -0.2172,
+    "elo": 1461.7,
+    "attack": 0.4985,
+    "defense": 0.7031,
+    "form": 0.148,
     "injury": 0.0,
     "rest_days": 3
   },
