@@ -1096,10 +1096,10 @@
     "rest_days": 3
   },
   "阿森纳": {
-    "elo": 2002.0,
-    "attack": 0.6801,
-    "defense": 0.501,
-    "form": 0.1027,
+    "elo": 2003.9,
+    "attack": 0.7193,
+    "defense": 0.5225,
+    "form": 0.3719,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2024,10 +2024,10 @@
     "rest_days": 3
   },
   "霍芬海姆": {
-    "elo": 1625.6,
-    "attack": 0.6275,
-    "defense": 0.652,
-    "form": 0.1631,
+    "elo": 1651.5,
+    "attack": 0.7422,
+    "defense": 0.6236,
+    "form": 0.4142,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -4328,10 +4328,10 @@
     "rest_days": 3
   },
   "柏林联合": {
-    "elo": 1358.5,
-    "attack": 0.3473,
-    "defense": 0.9884,
-    "form": -0.9279,
+    "elo": 1332.6,
+    "attack": 0.3486,
+    "defense": 1.068,
+    "form": -0.9495,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -4600,10 +4600,10 @@
     "rest_days": 3
   },
   "曼联": {
-    "elo": 1584.7,
-    "attack": 0.5639,
-    "defense": 0.7897,
-    "form": -0.3602,
+    "elo": 1582.8,
+    "attack": 0.5793,
+    "defense": 0.8183,
+    "form": -0.5521,
     "injury": 0.0,
     "rest_days": 3
   },
