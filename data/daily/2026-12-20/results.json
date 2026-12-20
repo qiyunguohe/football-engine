@@ -133,5 +133,14 @@
     "away_team": "门兴",
     "half_home_score": 1,
     "half_away_score": 0
+  },
+  {
+    "match_id": "3745034",
+    "home_score": 2,
+    "away_score": 2,
+    "home_team": "亚特兰大",
+    "away_team": "那不勒斯",
+    "half_home_score": 1,
+    "half_away_score": 2
   }
 ]

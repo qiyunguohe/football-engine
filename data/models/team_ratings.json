@@ -1792,10 +1792,10 @@
     "rest_days": 3
   },
   "那不勒斯": {
-    "elo": 1695.8,
-    "attack": 0.4986,
-    "defense": 0.4487,
-    "form": 0.2568,
+    "elo": 1697.6,
+    "attack": 0.5204,
+    "defense": 0.4753,
+    "form": 0.1798,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2144,10 +2144,10 @@
     "rest_days": 3
   },
   "亚特兰大": {
-    "elo": 1669.5,
-    "attack": 0.9622,
-    "defense": 0.6924,
-    "form": 0.6376,
+    "elo": 1667.7,
+    "attack": 0.9388,
+    "defense": 0.6953,
+    "form": 0.4463,
     "injury": 0.0,
     "rest_days": 3
   },
