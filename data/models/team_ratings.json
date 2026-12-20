@@ -752,10 +752,10 @@
     "rest_days": 3
   },
   "埃弗顿": {
-    "elo": 1717.1,
-    "attack": 0.5227,
-    "defense": 0.5829,
-    "form": -0.3271,
+    "elo": 1706.0,
+    "attack": 0.5069,
+    "defense": 0.5964,
+    "form": -0.529,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1240,10 +1240,10 @@
     "rest_days": 3
   },
   "海牙": {
-    "elo": 1201.0,
-    "attack": 0.5929,
-    "defense": 1.1226,
-    "form": -0.7616,
+    "elo": 1194.1,
+    "attack": 0.5351,
+    "defense": 1.1187,
+    "form": -0.8331,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1392,10 +1392,10 @@
     "rest_days": 3
   },
   "里昂": {
-    "elo": 1582.8,
-    "attack": 0.4949,
-    "defense": 0.6053,
-    "form": -0.3458,
+    "elo": 1575.0,
+    "attack": 0.517,
+    "defense": 0.6167,
+    "form": -0.2421,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1528,10 +1528,10 @@
     "rest_days": 3
   },
   "斯图加特": {
-    "elo": 1556.9,
-    "attack": 0.4973,
-    "defense": 0.7146,
-    "form": -0.6887,
+    "elo": 1552.2,
+    "attack": 0.484,
+    "defense": 0.7153,
+    "form": -0.7821,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1560,10 +1560,10 @@
     "rest_days": 3
   },
   "桑德兰": {
-    "elo": 1619.7,
-    "attack": 0.3031,
-    "defense": 0.4567,
-    "form": -0.3651,
+    "elo": 1615.1,
+    "attack": 0.3439,
+    "defense": 0.4825,
+    "form": -0.2556,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1624,10 +1624,10 @@
     "rest_days": 3
   },
   "水晶宫": {
-    "elo": 1581.5,
-    "attack": 0.5853,
-    "defense": 0.6944,
-    "form": 0.3314,
+    "elo": 1586.1,
+    "attack": 0.5986,
+    "defense": 0.6971,
+    "form": 0.232,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2080,10 +2080,10 @@
     "rest_days": 3
   },
   "弗赖堡": {
-    "elo": 1797.5,
-    "attack": 0.7746,
-    "defense": 0.4044,
-    "form": 0.7591,
+    "elo": 1802.2,
+    "attack": 0.7694,
+    "defense": 0.4002,
+    "form": 0.8314,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2152,10 +2152,10 @@
     "rest_days": 3
   },
   "马拉加": {
-    "elo": 1270.7,
-    "attack": 0.3185,
-    "defense": 0.8937,
-    "form": -0.9159,
+    "elo": 1266.3,
+    "attack": 0.3578,
+    "defense": 0.9121,
+    "form": -0.9411,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2264,10 +2264,10 @@
     "rest_days": 3
   },
   "巴列卡诺": {
-    "elo": 1524.1,
-    "attack": 0.4846,
-    "defense": 0.696,
-    "form": -0.3041,
+    "elo": 1528.5,
+    "attack": 0.5429,
+    "defense": 0.6985,
+    "form": 0.0871,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2288,10 +2288,10 @@
     "rest_days": 3
   },
   "诺丁汉森林": {
-    "elo": 1762.2,
-    "attack": 0.6039,
-    "defense": 0.6016,
-    "form": 0.0955,
+    "elo": 1773.3,
+    "attack": 0.6154,
+    "defense": 0.5781,
+    "form": 0.3669,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2328,10 +2328,10 @@
     "rest_days": 3
   },
   "佛罗伦萨": {
-    "elo": 1489.1,
-    "attack": 0.4908,
-    "defense": 0.6265,
-    "form": -0.2915,
+    "elo": 1471.3,
+    "attack": 0.4781,
+    "defense": 0.671,
+    "form": -0.504,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2352,10 +2352,10 @@
     "rest_days": 3
   },
   "卡利亚里": {
-    "elo": 1436.6,
-    "attack": 0.3419,
-    "defense": 0.6699,
-    "form": -0.5282,
+    "elo": 1425.6,
+    "attack": 0.3086,
+    "defense": 0.6398,
+    "form": -0.6697,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2376,10 +2376,10 @@
     "rest_days": 3
   },
   "都灵": {
-    "elo": 1484.9,
-    "attack": 0.4446,
-    "defense": 0.7071,
-    "form": -0.5841,
+    "elo": 1495.9,
+    "attack": 0.4364,
+    "defense": 0.6382,
+    "form": -0.1089,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -3520,10 +3520,10 @@
     "rest_days": 3
   },
   "奈梅亨": {
-    "elo": 1552.2,
-    "attack": 0.766,
-    "defense": 0.8071,
-    "form": -0.0527,
+    "elo": 1559.1,
+    "attack": 0.7969,
+    "defense": 0.7284,
+    "form": 0.2631,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -4624,10 +4624,10 @@
     "rest_days": 3
   },
   "博洛尼亚": {
-    "elo": 1693.4,
-    "attack": 0.5915,
-    "defense": 0.4716,
-    "form": 0.4982,
+    "elo": 1711.2,
+    "attack": 0.6394,
+    "defense": 0.4608,
+    "form": 0.6487,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -5200,10 +5200,10 @@
     "rest_days": 3
   },
   "南锡": {
-    "elo": 1463.6,
-    "attack": 0.6825,
-    "defense": 0.8962,
-    "form": 0.1789,
+    "elo": 1471.4,
+    "attack": 0.6863,
+    "defense": 0.8792,
+    "form": 0.1252,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -5672,10 +5672,10 @@
     "rest_days": 3
   },
   "马竞": {
-    "elo": 1809.8,
-    "attack": 0.7315,
-    "defense": 0.4464,
-    "form": 0.0925,
+    "elo": 1822.5,
+    "attack": 0.7305,
+    "defense": 0.4029,
+    "form": 0.3648,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -5928,18 +5928,18 @@
     "rest_days": 3
   },
   "蒙扎": {
-    "elo": 1496.7,
-    "attack": 0.5145,
-    "defense": 0.7556,
-    "form": 0.2565,
+    "elo": 1509.5,
+    "attack": 0.5347,
+    "defense": 0.7171,
+    "form": 0.4795,
     "injury": 0.0,
     "rest_days": 3
   },
   "威尼斯": {
-    "elo": 1362.3,
-    "attack": 0.2265,
-    "defense": 0.6929,
-    "form": -0.0564,
+    "elo": 1349.5,
+    "attack": 0.2396,
+    "defense": 0.6957,
+    "form": -0.3395,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -8584,10 +8584,10 @@
     "rest_days": 3
   },
   "阿德莱德联": {
-    "elo": 1347.9,
-    "attack": 0.5348,
-    "defense": 0.8689,
-    "form": -0.8578,
+    "elo": 1346.6,
+    "attack": 0.5178,
+    "defense": 0.8194,
+    "form": -0.6005,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -10336,10 +10336,10 @@
     "rest_days": 3
   },
   "塞尔塔": {
-    "elo": 1525.9,
-    "attack": 0.3637,
-    "defense": 0.4515,
-    "form": -0.7045,
+    "elo": 1513.2,
+    "attack": 0.3282,
+    "defense": 0.4778,
+    "form": -0.7932,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -11528,18 +11528,18 @@
     "rest_days": 3
   },
   "纽喷气机": {
-    "elo": 1381.2,
-    "attack": 0.7428,
-    "defense": 0.9982,
-    "form": -0.8672,
+    "elo": 1384.6,
+    "attack": 0.7056,
+    "defense": 0.9361,
+    "form": -0.607,
     "injury": 0.0,
     "rest_days": 3
   },
   "纽卡斯尔喷气机": {
-    "elo": 1383.8,
-    "attack": 0.7428,
-    "defense": 0.9982,
-    "form": -0.8672,
+    "elo": 1385.1,
+    "attack": 0.7056,
+    "defense": 0.9361,
+    "form": -0.607,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12168,10 +12168,10 @@
     "rest_days": 3
   },
   "阿德莱德": {
-    "elo": 1392.1,
-    "attack": 0.7022,
-    "defense": 0.9409,
-    "form": -0.7794,
+    "elo": 1388.7,
+    "attack": 0.6689,
+    "defense": 0.8843,
+    "form": -0.5456,
     "injury": 0.0,
     "rest_days": 3
   },
