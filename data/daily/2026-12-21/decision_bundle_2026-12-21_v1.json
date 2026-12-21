@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "created_at": "2026-12-21T16:00:16",
+  "inputs": {
+    "import_manifest": {
+      "import_date": "2026-12-21",
+      "source": "merged(sporttery+500wan)",
+      "fixture_count": 8,
+      "sha256": "222064ff659d765a01ba945dde21aef36740e35531d7a11077950e7a57f12216",
+      "timestamp": "2026-12-21T16:00:14.896302",
+      "fallback_used": true
+    },
+    "config_prediction": "22b93b36757b3c2497af4bb87f079906f4fce22e0426fdd89f6329352e1a1c56",
+    "config_strategy": "06d267731accab91f0473662cead4a0ce041944f39bdc3ad2e3972fec02f4138",
+    "model_code_hashes": {}
+  },
+  "outputs": {
+    "predictions_hash": "2a0904d4cfce15511ecf6578cfe2af7bfe679dbe0d6516d6e80cc29219e027b3",
+    "predictions_count": 5,
+    "betting_plan_hash": "edaf9132f185f484cda818f8cce57e0452426b8a15a287c1cd3a9748c9828410",
+    "total_stake": 0.0
+  },
+  "bundle_sha256": "bdc2c1d61f3af8c148a2fa6d113c0a08a1f099a45bb6bc7812dcc92f072009f1"
+}

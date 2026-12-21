@@ -1,14 +1,14 @@
 {
   "generated_at": "2026-12-21",
-  "total_matches": 384,
+  "total_matches": 385,
   "date_range": [
     "2026-07-19",
-    "2026-08-25"
+    "2026-12-21"
   ],
   "overall": {
-    "hit_rate": 0.5,
-    "brier_final": 0.6257,
-    "brier_model": 0.6599,
+    "hit_rate": 0.4987,
+    "brier_final": 0.6256,
+    "brier_model": 0.66,
     "brier_market": 0.596,
     "brier_djyy": 0.646
   },
@@ -468,21 +468,33 @@
       "brier_market": 0.3049,
       "brier_djyy": null,
       "pnl": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "n": 1,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "cum_hit_rate": 0.4987,
+      "brier_final": 0.5861,
+      "brier_model": 0.6725,
+      "brier_market": null,
+      "brier_djyy": null,
+      "pnl": 0.0
     }
   ],
   "rolling7": {
-    "n": 96,
-    "hit_rate": 0.6771,
-    "brier_final": 0.5271,
+    "n": 89,
+    "hit_rate": 0.6742,
+    "brier_final": 0.5279,
     "pnl": -199.1
   },
   "prev7": {
-    "n": 94,
-    "hit_rate": 0.4362,
-    "brier_final": 0.6547,
-    "pnl": -450.0
+    "n": 99,
+    "hit_rate": 0.4545,
+    "brier_final": 0.6361,
+    "pnl": -300.0
   },
-  "verdict": "命中率提升 +24pt",
+  "verdict": "命中率提升 +22pt",
   "by_league": [
     {
       "layer": "欧冠",
@@ -687,6 +699,12 @@
       "n": 1,
       "hit_rate": 1.0,
       "brier_final": 0.4852
+    },
+    {
+      "layer": "&#28595;&#36229;",
+      "n": 1,
+      "hit_rate": 0.0,
+      "brier_final": 0.5861
     }
   ],
   "by_odds_band": [
@@ -698,9 +716,9 @@
     },
     {
       "layer": "2.0-3.0",
-      "n": 127,
-      "hit_rate": 0.4331,
-      "brier_final": 0.6537
+      "n": 128,
+      "hit_rate": 0.4297,
+      "brier_final": 0.6531
     },
     {
       "layer": "1.0-1.5",
@@ -724,9 +742,9 @@
     },
     {
       "layer": "low",
-      "n": 100,
-      "hit_rate": 0.42,
-      "brier_final": 0.6541
+      "n": 101,
+      "hit_rate": 0.4158,
+      "brier_final": 0.6534
     },
     {
       "layer": "high",

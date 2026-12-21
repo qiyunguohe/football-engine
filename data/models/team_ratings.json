@@ -11912,10 +11912,10 @@
     "rest_days": 3
   },
   "麦克阿瑟FC": {
-    "elo": 1545.8,
-    "attack": 0.7644,
-    "defense": 0.6419,
-    "form": 0.6045,
+    "elo": 1522.0,
+    "attack": 0.7602,
+    "defense": 0.6849,
+    "form": 0.1232,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -11928,10 +11928,10 @@
     "rest_days": 3
   },
   "中央海岸水手": {
-    "elo": 1424.3,
-    "attack": 0.7005,
-    "defense": 0.9001,
-    "form": -0.729,
+    "elo": 1448.1,
+    "attack": 0.7378,
+    "defense": 0.8827,
+    "form": -0.2103,
     "injury": 0.0,
     "rest_days": 3
   },

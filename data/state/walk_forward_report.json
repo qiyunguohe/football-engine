@@ -1,25 +1,25 @@
 {
-  "total_matches": 384,
+  "total_matches": 385,
   "date_range": [
     "2026-07-19",
-    "2026-08-25"
+    "2026-12-21"
   ],
   "metrics": {
-    "brier": 0.6257,
-    "weighted_brier": 0.6246,
-    "rps": 0.2129,
-    "weighted_rps": 0.2126,
-    "log_loss": 1.0404,
-    "hit_rate": 0.5078,
-    "ece": 0.1622
+    "brier": 0.6256,
+    "weighted_brier": 0.6244,
+    "rps": 0.213,
+    "weighted_rps": 0.2128,
+    "log_loss": 1.0402,
+    "hit_rate": 0.5065,
+    "ece": 0.165
   },
   "draw_analysis": {
     "actual_draws": 103,
-    "actual_draw_rate": 0.2682,
+    "actual_draw_rate": 0.2675,
     "predicted_draws": 15,
-    "predicted_draw_rate": 0.0391,
+    "predicted_draw_rate": 0.039,
     "max_draw_prob": 0.4592,
-    "avg_draw_prob": 0.283,
+    "avg_draw_prob": 0.2829,
     "avg_market_draw": 0.2485,
     "market_high_draw_n": 81,
     "market_high_draw_actual": 27,
@@ -27,8 +27,8 @@
   },
   "strategy_comparison": {
     "model": {
-      "hit_rate": 0.5,
-      "n": 384
+      "hit_rate": 0.4987,
+      "n": 385
     },
     "market": {
       "hit_rate": 0.5404,
