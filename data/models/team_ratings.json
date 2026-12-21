@@ -752,10 +752,10 @@
     "rest_days": 3
   },
   "埃弗顿": {
-    "elo": 1706.0,
-    "attack": 0.5069,
-    "defense": 0.5964,
-    "form": -0.529,
+    "elo": 1683.9,
+    "attack": 0.4927,
+    "defense": 0.6086,
+    "form": -0.6703,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -2048,10 +2048,10 @@
     "rest_days": 3
   },
   "沙尔克04": {
-    "elo": 1487.1,
-    "attack": 0.4566,
-    "defense": 0.8679,
-    "form": -0.373,
+    "elo": 1499.6,
+    "attack": 0.4825,
+    "defense": 0.8185,
+    "form": 0.0389,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -3264,10 +3264,10 @@
     "rest_days": 3
   },
   "门兴": {
-    "elo": 1475.4,
-    "attack": 0.6538,
-    "defense": 0.9504,
-    "form": -0.6146,
+    "elo": 1462.9,
+    "attack": 0.6252,
+    "defense": 0.9281,
+    "form": -0.7302,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -10384,10 +10384,10 @@
     "rest_days": 3
   },
   "诺丁汉": {
-    "elo": 1501.7,
-    "attack": 0.5693,
-    "defense": 0.7079,
-    "form": -0.3141,
+    "elo": 1523.8,
+    "attack": 0.5842,
+    "defense": 0.6741,
+    "form": 0.0801,
     "injury": 0.0,
     "rest_days": 3
   },
