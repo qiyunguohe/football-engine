@@ -1,7 +1,7 @@
 {
-  "temperature": 0.960142,
-  "n_samples": 385,
-  "ece_before": 0.165,
-  "ece_after": 0.1584,
+  "temperature": 0.950503,
+  "n_samples": 389,
+  "ece_before": 0.17,
+  "ece_after": 0.1599,
   "fitted": true
 }

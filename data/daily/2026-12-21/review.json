@@ -1,13 +1,13 @@
 {
   "date": "2026-12-21",
-  "n_matches": 1,
-  "hit_rate": 0.0,
-  "hits": 0,
+  "n_matches": 5,
+  "hit_rate": 0.2,
+  "hits": 1,
   "source_brier": {
-    "model": 0.6725,
+    "model": 0.6478,
     "market": null,
     "djyy": null,
-    "final": 0.5861
+    "final": 0.5791
   },
   "by_league": {
     "&#28595;&#36229;": {
@@ -15,67 +15,116 @@
       "hit_rate": 0.0,
       "wilson_lower": 0.0,
       "avg_brier": 0.5861
+    },
+    "&#33889;&#36229;": {
+      "n": 2,
+      "hit_rate": 0.0,
+      "wilson_lower": 0.0,
+      "avg_brier": 0.6718
+    },
+    "&#33521;&#36229;": {
+      "n": 1,
+      "hit_rate": 0.0,
+      "wilson_lower": 0.0,
+      "avg_brier": 0.5861
+    },
+    "&#35199;&#30002;": {
+      "n": 1,
+      "hit_rate": 1.0,
+      "wilson_lower": 0.2065,
+      "avg_brier": 0.3796
     }
   },
   "by_confidence_tier": {
     "low": {
-      "n": 1,
+      "n": 3,
       "hit_rate": 0.0,
       "wilson_lower": 0.0,
       "avg_brier": 0.5861
+    },
+    "mid": {
+      "n": 2,
+      "hit_rate": 0.5,
+      "wilson_lower": 0.0945,
+      "avg_brier": 0.5685
     }
   },
   "by_odds_band": {
     "2.0-3.0": {
-      "n": 1,
+      "n": 4,
       "hit_rate": 0.0,
       "wilson_lower": 0.0,
-      "avg_brier": 0.5861
+      "avg_brier": 0.6289
+    },
+    "1.5-2.0": {
+      "n": 1,
+      "hit_rate": 1.0,
+      "wilson_lower": 0.2065,
+      "avg_brier": 0.3796
     }
   },
   "score_stats": {
     "top1": 0,
     "top3": 0,
     "top5": 0,
-    "top8": 0,
-    "any": 0
+    "top8": 2,
+    "any": 2
   },
-  "score_rank_hist": {},
+  "score_rank_hist": {
+    "6": 1,
+    "7": 1
+  },
   "score_source_stats": {
     "djyy": {
       "n": 0,
       "hits": 0
     },
     "mc": {
-      "n": 0,
+      "n": 2,
       "hits": 0
     }
   },
   "market_signal_stats": {
-    "n": 1,
-    "hits": 1
+    "n": 5,
+    "hits": 5
   },
   "layered": {
-    "log_loss_final": 0.966,
+    "log_loss_final": 0.9623,
     "goal_framework": {
-      "n": 1,
-      "hits": 1
+      "n": 5,
+      "hits": 4
     },
     "prob_bands": {
+      "40-50%": {
+        "n": 2,
+        "hit_rate": 0.5
+      },
       "<40%": {
-        "n": 1,
+        "n": 3,
         "hit_rate": 0.0
       }
     },
     "freshness_groups": {
       "watch": {
-        "n": 1,
-        "hit_rate": 0.0
+        "n": 5,
+        "hit_rate": 0.2
       }
     }
   },
-  "biases": [],
+  "biases": [
+    {
+      "dimension": "outcome",
+      "key": "all",
+      "outcome": "draw",
+      "predicted_avg": 0.2517,
+      "actual_rate": 0.0,
+      "gap": 0.2517,
+      "n": 5,
+      "severity": "warn",
+      "suggested_action": "increase market_weight (trust market on draws)"
+    }
+  ],
   "total_pnl": 0.0,
-  "generated_at": "2026-12-21T16:00:51.876829",
-  "sha256": "d3d36206ee26fefcdfb86412764718f9"
+  "generated_at": "2026-12-22T18:03:22.046755",
+  "sha256": "711db339b019c2505e1cdf9455ba4764"
 }

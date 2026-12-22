@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21",
-  "total_matches": 385,
+  "generated_at": "2026-12-22",
+  "total_matches": 389,
   "date_range": [
     "2026-07-19",
     "2026-12-21"
   ],
   "overall": {
-    "hit_rate": 0.4987,
-    "brier_final": 0.6256,
-    "brier_model": 0.66,
+    "hit_rate": 0.4961,
+    "brier_final": 0.6251,
+    "brier_model": 0.6598,
     "brier_market": 0.596,
     "brier_djyy": 0.646
   },
@@ -471,21 +471,21 @@
     },
     {
       "date": "2026-12-21",
-      "n": 1,
-      "hits": 0,
-      "hit_rate": 0.0,
-      "cum_hit_rate": 0.4987,
-      "brier_final": 0.5861,
-      "brier_model": 0.6725,
+      "n": 5,
+      "hits": 1,
+      "hit_rate": 0.2,
+      "cum_hit_rate": 0.4961,
+      "brier_final": 0.5791,
+      "brier_model": 0.6478,
       "brier_market": null,
       "brier_djyy": null,
       "pnl": 0.0
     }
   ],
   "rolling7": {
-    "n": 89,
-    "hit_rate": 0.6742,
-    "brier_final": 0.5279,
+    "n": 93,
+    "hit_rate": 0.6559,
+    "brier_final": 0.5269,
     "pnl": -199.1
   },
   "prev7": {
@@ -494,7 +494,7 @@
     "brier_final": 0.6361,
     "pnl": -300.0
   },
-  "verdict": "命中率提升 +22pt",
+  "verdict": "命中率提升 +20pt",
   "by_league": [
     {
       "layer": "欧冠",
@@ -665,6 +665,12 @@
       "brier_final": 0.4565
     },
     {
+      "layer": "&#33889;&#36229;",
+      "n": 2,
+      "hit_rate": 0.0,
+      "brier_final": 0.6718
+    },
+    {
       "layer": "亚冠精英",
       "n": 1,
       "hit_rate": 0.0,
@@ -705,20 +711,32 @@
       "n": 1,
       "hit_rate": 0.0,
       "brier_final": 0.5861
+    },
+    {
+      "layer": "&#33521;&#36229;",
+      "n": 1,
+      "hit_rate": 0.0,
+      "brier_final": 0.5861
+    },
+    {
+      "layer": "&#35199;&#30002;",
+      "n": 1,
+      "hit_rate": 1.0,
+      "brier_final": 0.3796
     }
   ],
   "by_odds_band": [
     {
       "layer": "1.5-2.0",
-      "n": 137,
-      "hit_rate": 0.4964,
-      "brier_final": 0.637
+      "n": 138,
+      "hit_rate": 0.5,
+      "brier_final": 0.6352
     },
     {
       "layer": "2.0-3.0",
-      "n": 128,
-      "hit_rate": 0.4297,
-      "brier_final": 0.6531
+      "n": 131,
+      "hit_rate": 0.4198,
+      "brier_final": 0.6529
     },
     {
       "layer": "1.0-1.5",
@@ -736,15 +754,15 @@
   "by_conf_tier": [
     {
       "layer": "mid",
-      "n": 236,
-      "hit_rate": 0.5424,
-      "brier_final": 0.6038
+      "n": 238,
+      "hit_rate": 0.542,
+      "brier_final": 0.6035
     },
     {
       "layer": "low",
-      "n": 101,
-      "hit_rate": 0.4158,
-      "brier_final": 0.6534
+      "n": 103,
+      "hit_rate": 0.4078,
+      "brier_final": 0.6521
     },
     {
       "layer": "high",
