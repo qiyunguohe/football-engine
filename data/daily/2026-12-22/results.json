@@ -277,5 +277,50 @@
     "away_team": "恩比",
     "half_home_score": 0,
     "half_away_score": 0
+  },
+  {
+    "match_id": "周二001",
+    "home_score": 3,
+    "away_score": 2,
+    "home_team": "布拉加",
+    "away_team": "维塞乌",
+    "half_home_score": 1,
+    "half_away_score": 0
+  },
+  {
+    "match_id": "周二002",
+    "home_score": 1,
+    "away_score": 2,
+    "home_team": "国际米兰",
+    "away_team": "拉齐奥",
+    "half_home_score": 0,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "周二003",
+    "home_score": 3,
+    "away_score": 1,
+    "home_team": "里斯本",
+    "away_team": "埃斯托里",
+    "half_home_score": 0,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3874424",
+    "home_score": 1,
+    "away_score": 2,
+    "home_team": "国米",
+    "away_team": "拉齐奥",
+    "half_home_score": 0,
+    "half_away_score": 1
+  },
+  {
+    "match_id": "3775708",
+    "home_score": 3,
+    "away_score": 1,
+    "home_team": "葡萄牙体育",
+    "away_team": "埃斯托里尔",
+    "half_home_score": 0,
+    "half_away_score": 1
   }
 ]
