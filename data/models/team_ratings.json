@@ -648,10 +648,10 @@
     "rest_days": 3
   },
   "奥林匹亚科斯": {
-    "elo": 1701.1,
-    "attack": 0.781,
-    "defense": 0.6048,
-    "form": 0.3147,
+    "elo": 1694.7,
+    "attack": 0.74,
+    "defense": 0.581,
+    "form": 0.2203,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12256,10 +12256,10 @@
     "rest_days": 3
   },
   "AEK雅典": {
-    "elo": 1617.8,
-    "attack": 0.8626,
-    "defense": 0.6608,
-    "form": 0.3604,
+    "elo": 1624.2,
+    "attack": 0.8137,
+    "defense": 0.6316,
+    "form": 0.2523,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12800,10 +12800,10 @@
     "rest_days": 3
   },
   "扎马雷克": {
-    "elo": 1527.2,
-    "attack": 0.8911,
-    "defense": 0.8307,
-    "form": 0.357,
+    "elo": 1538.4,
+    "attack": 0.8394,
+    "defense": 0.7497,
+    "form": 0.5499,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12856,10 +12856,10 @@
     "rest_days": 3
   },
   "金字塔": {
-    "elo": 1577.6,
-    "attack": 0.9263,
-    "defense": 0.7638,
-    "form": 0.657,
+    "elo": 1577.2,
+    "attack": 0.836,
+    "defense": 0.6893,
+    "form": 0.4599,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12912,9 +12912,9 @@
     "rest_days": 3
   },
   "史莫哈": {
-    "elo": 1503.0,
-    "attack": 0.9377,
-    "defense": 0.9377,
+    "elo": 1503.4,
+    "attack": 0.8463,
+    "defense": 0.8463,
     "form": 0.0,
     "injury": 0.0,
     "rest_days": 3
@@ -13224,10 +13224,10 @@
     "rest_days": 3
   },
   "塔拉贾伊什": {
-    "elo": 1483.8,
-    "attack": 0.8463,
-    "defense": 0.8815,
-    "form": -0.3,
+    "elo": 1472.6,
+    "attack": 0.7638,
+    "defense": 0.8307,
+    "form": -0.51,
     "injury": 0.0,
     "rest_days": 3
   },
