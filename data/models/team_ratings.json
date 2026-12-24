@@ -648,10 +648,10 @@
     "rest_days": 3
   },
   "奥林匹亚科斯": {
-    "elo": 1694.7,
-    "attack": 0.74,
-    "defense": 0.581,
-    "form": 0.2203,
+    "elo": 1688.8,
+    "attack": 0.703,
+    "defense": 0.5595,
+    "form": 0.1542,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1768,10 +1768,10 @@
     "rest_days": 3
   },
   "布拉加": {
-    "elo": 1677.0,
-    "attack": 0.7461,
-    "defense": 0.4287,
-    "form": 0.7953,
+    "elo": 1682.7,
+    "attack": 0.7789,
+    "defense": 0.4573,
+    "form": 0.8567,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -1856,10 +1856,10 @@
     "rest_days": 3
   },
   "埃斯托里尔": {
-    "elo": 1398.6,
-    "attack": 0.4851,
-    "defense": 0.9521,
-    "form": -0.8113,
+    "elo": 1392.4,
+    "attack": 0.473,
+    "defense": 0.9648,
+    "form": -0.8679,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -9568,10 +9568,10 @@
     "rest_days": 3
   },
   "葡萄牙体育": {
-    "elo": 1701.4,
-    "attack": 0.6809,
-    "defense": 0.4286,
-    "form": 0.5886,
+    "elo": 1707.6,
+    "attack": 0.7201,
+    "defense": 0.422,
+    "form": 0.712,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -9648,10 +9648,10 @@
     "rest_days": 3
   },
   "维塞乌": {
-    "elo": 1477.7,
-    "attack": 0.6409,
-    "defense": 0.7758,
-    "form": -0.7047,
+    "elo": 1472.0,
+    "attack": 0.6488,
+    "defense": 0.8057,
+    "form": -0.7933,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12256,10 +12256,10 @@
     "rest_days": 3
   },
   "AEK雅典": {
-    "elo": 1624.2,
-    "attack": 0.8137,
-    "defense": 0.6316,
-    "form": 0.2523,
+    "elo": 1630.1,
+    "attack": 0.7695,
+    "defense": 0.6052,
+    "form": 0.1766,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12784,34 +12784,34 @@
     "rest_days": 3
   },
   "埃及国民银行": {
-    "elo": 1523.5,
-    "attack": 0.9294,
-    "defense": 0.8342,
-    "form": 0.21,
+    "elo": 1518.4,
+    "attack": 0.9092,
+    "defense": 0.8232,
+    "form": 0.147,
     "injury": 0.0,
     "rest_days": 3
   },
   "马斯里": {
-    "elo": 1531.7,
-    "attack": 0.9574,
-    "defense": 0.8518,
-    "form": 0.3,
+    "elo": 1554.0,
+    "attack": 1.04,
+    "defense": 0.8391,
+    "form": 0.51,
     "injury": 0.0,
     "rest_days": 3
   },
   "扎马雷克": {
-    "elo": 1538.4,
-    "attack": 0.8394,
-    "defense": 0.7497,
-    "form": 0.5499,
+    "elo": 1548.6,
+    "attack": 0.7927,
+    "defense": 0.6766,
+    "form": 0.6849,
     "injury": 0.0,
     "rest_days": 3
   },
   "阿拉伯建筑": {
-    "elo": 1464.3,
-    "attack": 0.689,
-    "defense": 0.7759,
-    "form": -0.282,
+    "elo": 1468.7,
+    "attack": 0.657,
+    "defense": 0.7354,
+    "form": -0.1974,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12856,10 +12856,10 @@
     "rest_days": 3
   },
   "金字塔": {
-    "elo": 1577.2,
-    "attack": 0.836,
-    "defense": 0.6893,
-    "form": 0.4599,
+    "elo": 1576.8,
+    "attack": 0.7545,
+    "defense": 0.6221,
+    "form": 0.3219,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12912,9 +12912,9 @@
     "rest_days": 3
   },
   "史莫哈": {
-    "elo": 1503.4,
-    "attack": 0.8463,
-    "defense": 0.8463,
+    "elo": 1503.8,
+    "attack": 0.7638,
+    "defense": 0.7638,
     "form": 0.0,
     "injury": 0.0,
     "rest_days": 3
@@ -13184,10 +13184,10 @@
     "rest_days": 3
   },
   "艾尔格纳": {
-    "elo": 1421.7,
-    "attack": 0.8342,
-    "defense": 1.0636,
-    "form": -0.657,
+    "elo": 1399.4,
+    "attack": 0.8232,
+    "defense": 1.1358,
+    "form": -0.7599,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -13224,10 +13224,10 @@
     "rest_days": 3
   },
   "塔拉贾伊什": {
-    "elo": 1472.6,
-    "attack": 0.7638,
-    "defense": 0.8307,
-    "form": -0.51,
+    "elo": 1462.4,
+    "attack": 0.6893,
+    "defense": 0.7849,
+    "form": -0.657,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -13264,10 +13264,10 @@
     "rest_days": 3
   },
   "奥林匹克埃尔卡纳": {
-    "elo": 1473.1,
-    "attack": 0.8055,
-    "defense": 0.869,
-    "form": -0.21,
+    "elo": 1478.2,
+    "attack": 0.7973,
+    "defense": 0.8546,
+    "form": -0.147,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -13328,9 +13328,9 @@
     "rest_days": 3
   },
   "马哈拉": {
-    "elo": 1498.4,
-    "attack": 0.9132,
-    "defense": 0.9132,
+    "elo": 1494.0,
+    "attack": 0.8593,
+    "defense": 0.8593,
     "form": 0.0,
     "injury": 0.0,
     "rest_days": 3
@@ -13360,17 +13360,17 @@
     "rest_days": 3
   },
   "曼斯菲尔德": {
-    "elo": 1497.0,
-    "attack": 0.9377,
-    "defense": 0.9377,
+    "elo": 1494.3,
+    "attack": 0.8815,
+    "defense": 0.8815,
     "form": 0.0,
     "injury": 0.0,
     "rest_days": 3
   },
   "莱顿东方": {
-    "elo": 1503.0,
-    "attack": 0.9377,
-    "defense": 0.9377,
+    "elo": 1505.7,
+    "attack": 0.8815,
+    "defense": 0.8815,
     "form": 0.0,
     "injury": 0.0,
     "rest_days": 3
