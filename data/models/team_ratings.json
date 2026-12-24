@@ -12832,18 +12832,18 @@
     "rest_days": 3
   },
   "现代体育": {
-    "elo": 1514.3,
-    "attack": 0.8406,
-    "defense": 0.799,
-    "form": 0.153,
+    "elo": 1531.1,
+    "attack": 0.7938,
+    "defense": 0.7211,
+    "form": 0.4071,
     "injury": 0.0,
     "rest_days": 3
   },
   "阿赫利": {
-    "elo": 1484.4,
-    "attack": 0.8463,
-    "defense": 0.8849,
-    "form": -0.09,
+    "elo": 1488.4,
+    "attack": 0.8342,
+    "defense": 0.869,
+    "form": -0.063,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12904,10 +12904,10 @@
     "rest_days": 3
   },
   "佩特捷德": {
-    "elo": 1467.0,
-    "attack": 0.8463,
-    "defense": 0.9166,
-    "form": -0.3,
+    "elo": 1450.2,
+    "attack": 0.7638,
+    "defense": 0.8624,
+    "form": -0.51,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -12920,18 +12920,18 @@
     "rest_days": 3
   },
   "切拉米卡克里奥帕特拉": {
-    "elo": 1507.4,
-    "attack": 0.7503,
-    "defense": 0.7245,
-    "form": 0.1029,
+    "elo": 1503.4,
+    "attack": 0.7475,
+    "defense": 0.7242,
+    "form": 0.072,
     "injury": 0.0,
     "rest_days": 3
   },
   "泽德FC": {
-    "elo": 1522.2,
-    "attack": 0.9166,
-    "defense": 0.878,
-    "form": 0.09,
+    "elo": 1499.4,
+    "attack": 0.8272,
+    "defense": 0.8628,
+    "form": -0.237,
     "injury": 0.0,
     "rest_days": 3
   },
@@ -13176,10 +13176,10 @@
     "rest_days": 3
   },
   "艾德瀚德": {
-    "elo": 1531.1,
-    "attack": 0.8805,
-    "defense": 0.8101,
-    "form": 0.3,
+    "elo": 1553.9,
+    "attack": 0.865,
+    "defense": 0.7311,
+    "form": 0.51,
     "injury": 0.0,
     "rest_days": 3
   },
